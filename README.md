@@ -187,8 +187,9 @@ streamlit run app/app.py
 
 ## 🌐 Live Demo
 
-👉 **Streamlit:**  Coming soon
+🚀 **Try the Live Application Here:**
 
+https://princy-007-stock-market-prediction-system-appapp-ajrmqm.streamlit.app/
 ---
 
 ## 📌 Future Improvements
